@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Uygulama ikonu: gri S kıvrımı + iki küçük bayrak (sol üst Bulgaristan, sağ alt Türkiye) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- yumuşak gri hale -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M69,10 C69,44 63,54 54,54 C45,54 39,64 39,98"
+        android:strokeColor="#EEEEEE"
+        android:strokeLineCap="round"
+        android:strokeWidth="11" />
+    <!-- kıvrım -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M69,10 C69,44 63,54 54,54 C45,54 39,64 39,98"
+        android:strokeColor="#8A8A8A"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.5" />
+
+    <!-- Bulgaristan -->
+    <group>
+        <clip-path android:pathData="M33,38 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0 Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M33,29 h18 v6 h-18 Z" />
+        <path android:fillColor="#00966E" android:pathData="M33,35 h18 v6 h-18 Z" />
+        <path android:fillColor="#D62612" android:pathData="M33,41 h18 v6 h-18 Z" />
+    </group>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M33,38 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0 Z"
+        android:strokeColor="#D0D0D0"
+        android:strokeWidth="0.8" />
+
+    <!-- Türkiye -->
+    <path android:fillColor="#E30A17" android:pathData="M57,70 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M59.93,70 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z" />
+    <path android:fillColor="#E30A17" android:pathData="M61.96,70 a3.6,3.6 0 1,0 7.2,0 a3.6,3.6 0 1,0 -7.2,0 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M67.99,70 L72.06,71.32 L69.54,67.86 L69.54,72.14 L72.06,68.68 Z" />
+</vector>
